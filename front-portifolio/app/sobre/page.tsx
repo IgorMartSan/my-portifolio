@@ -12,10 +12,10 @@ export default function SobrePage() {
             <div className="max-w-3xl space-y-6">
               <div className="space-y-4">
                 <h1 className="text-4xl font-semibold tracking-tight text-balance md:text-6xl">
-                  Igor Martins Santos
+                 Bem-vindo ao meu portfólio
                 </h1>
                 <p className="text-lg text-muted-foreground md:text-xl">
-                  Bem-vindo ao meu portfólio
+                  {/* Bem-vindo ao meu portfólio */}
                 </p>
               </div>
 
@@ -50,21 +50,7 @@ export default function SobrePage() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-border/60 bg-muted/30 p-6 shadow-sm">
-              <p className="mb-4 text-sm font-medium text-foreground">Programador</p>
-              <pre className="overflow-x-auto text-xs leading-5 text-muted-foreground md:text-sm">
-{String.raw`    .--.
-   |o_o |
-   |:_/ |
-  //   \ \
- (|     | )
-/\_   _/\
-\___)=(___/
-   |   |
-  /_| |_\
-  coder()`}
-              </pre>
-            </div>
+
           </div>
         </section>
       </div>
